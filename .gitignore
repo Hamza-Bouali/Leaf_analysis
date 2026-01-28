@@ -1,0 +1,70 @@
+# Node.js/Next.js
+node_modules/
+.next/
+*.log
+pnpm-lock.yaml
+yarn.lock
+npm-debug.log*
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.env
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb~
+
+# Data/Artifacts
+*.h5
+*.pt
+artifacts/
+models/
+ngrok/
+
+# VSCode/IDE
+.vscode/
+*.code-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build/Dist
+build/
+dist/
+
+# Test/Temp
+*.tmp
+*.bak
+*.swp
+
+# Ignore exported/temporary images
+*.png
+*.jpg
+*.jpeg
+!public/*.png
+!public/*.jpg
+!public/*.jpeg
+
+# Ignore local secrets/config
+secrets.*
+config.*
+
+# Ignore PowerShell scripts output
+*.ps1~
+
+# Ignore coverage
+coverage/
+*.cover
+
+# Ignore notebook outputs
+*.out
+
+# Ignore backup files
+*~
