@@ -57,16 +57,14 @@ npm run dev
 cd leaf_classification_API
 # Installer TensorFlow, FastAPI, Pillow, etc.
 pip install tensorflow fastapi pillow uvicorn
-python app.py
-# L’API écoute par défaut sur http://127.0.0.1:8000
+uvicorn app:app --reload
 ```
 
 ### 3. Lancer l’API Segmentation
 ```bash
 cd Leaf_Segementation_API
 pip install -r requirements.txt
-python main.py
-# L’API écoute par défaut sur http://127.0.0.1:8000
+uvicorn main:app --reload --port 8001
 ```
 
 ### 4. Utilisation
